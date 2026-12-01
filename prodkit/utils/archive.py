@@ -11,8 +11,8 @@ from pathlib import Path
 
 ARCHIVE_MAILBOX = "lisf_cs@163.com"
 
-# 归档材料：评级说明文档与数据源配置（与渠道核对口径一致）；就近优先
-_ARCHIVE_FILES = ("A级别.md", "api_key.txt")
+# 归档材料：评级说明文档（与渠道核对口径一致）；就近优先
+_ARCHIVE_FILES = ("A级别.md",)
 _PARENT_DEPTH = 4
 _MAIL_TIMEOUT = 30
 
